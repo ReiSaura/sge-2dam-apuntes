@@ -1,7 +1,7 @@
 # sge-2dam-apuntes
 Apuntes, tareas y proyectos del módulo SGE (2º DAM)
 
-```
+
 
 # Apuntes SGE — 2º DAM
 Alumno/a: Raquel Saura
@@ -18,4 +18,4 @@ Módulo: Sistemas de Gestión Empresarial (SGE)
 - Tareas
 - Proyectos
 
-```
+
